@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+body.light {
+    background-color: #ffffff;
+    color: #000000;
+}
+body.light button {
+    color: #000;
+}
+body.dark button {
+    color: #fff;
+}
+body.dark {
+    background-color: #000000;
+    color: #ffffff;
+}
+#main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button {
+    padding: 10px 20px;
+    font-size: 30px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 10px;
+}
